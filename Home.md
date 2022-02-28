@@ -22,7 +22,7 @@ Some of steps described:
 Install doctl: https://docs.digitalocean.com/reference/doctl/how-to/install/
 
 Execute in terminal: 
-doctl kubernetes cluster kubeconfig save **868163e1-f331-264565-bf5e-f6874b82267355b6 ** ( change it )
+<p> ``` doctl kubernetes cluster kubeconfig save **868163e1-f331-264565-bf5e-f6874b82267355b6 ** ``` ( change it ) 
 
 In API dashboard create own token to login into kubernetes cluster
 https://cloud.digitalocean.com/account/api/
@@ -32,3 +32,13 @@ https://cloud.digitalocean.com/account/api/
 Request limit for node pool on maximum nodes. (19 nodes for start)
 
 configure your machine to work with cluster
+
+Install in your machine helm and check connection to cluster
+
+``` kubectl get nodes ```
+<p> <img width="476" alt="Screenshot 2022-02-28 at 13 17 52" src="https://user-images.githubusercontent.com/23210503/155974471-89873aeb-1a85-4914-9524-ea39901e76cd.png">
+
+if cluster connection successful you can deploy with helm all chart.
+
+``` helm install bella-ciao ./bellaciao -nprod ``` 
+
